@@ -17,14 +17,14 @@
 
 ## Blockchains
 
-* [Fuel](https://github.com/FuelLabs/fuel-core) ⭐ 56,726 | 🐛 220 | 🌐 Rust | 📅 2026-11-29.
+* [Fuel](https://github.com/FuelLabs/fuel-core) ⭐ 56,724 | 🐛 220 | 🌐 Rust | 📅 2026-12-02.
   Rust full node implementation of the Fuel protocol.
 * [Libra](https://github.com/libra/libra) ⭐ 16,655 | 🐛 368 | 🌐 Rust | 📅 2026-11-27.
   Global currency and financial infrastructure that empowers billions
   of people.
 * [Solana](https://github.com/solana-labs/solana) ⚠️ Archived.
   Blockchain Rebuilt for Scale.
-* [Sui Network](https://github.com/MystenLabs/sui) ⭐ 7,780 | 🐛 856 | 🌐 Rust | 📅 2026-11-30.
+* [Sui Network](https://github.com/MystenLabs/sui) ⭐ 7,782 | 🐛 859 | 🌐 Rust | 📅 2026-12-02.
   A next-generation smart contract platform with high throughput, low
   latency, and an asset-oriented programming model powered by the Move
   programming language.
@@ -32,24 +32,24 @@
   Polkadot Node Implementation.
 * [Parity Ethereum](https://github.com/paritytech/parity-ethereum) ⚠️ Archived.
   The fast, light, and robust EVM and WASM client.
-* [Grin](https://github.com/mimblewimble/grin) ⭐ 5,100 | 🐛 129 | 🌐 Rust | 📅 2026-11-30.
+* [Grin](https://github.com/mimblewimble/grin) ⭐ 5,101 | 🐛 130 | 🌐 Rust | 📅 2026-11-30.
   Minimal implementation of the MimbleWimble protocol.
-* [Lighthouse](https://github.com/sigp/lighthouse) ⭐ 3,501 | 🐛 591 | 🌐 Rust | 📅 2026-11-30.
+* [Lighthouse](https://github.com/sigp/lighthouse) ⭐ 3,501 | 🐛 591 | 🌐 Rust | 📅 2026-12-02.
   Fast and secure Ethereum 2.0 client.
-* [Stacks 2.0](https://github.com/blockstack/stacks-blockchain) ⭐ 3,064 | 🐛 701 | 🌐 Rust | 📅 2026-11-30.
+* [Stacks 2.0](https://github.com/blockstack/stacks-blockchain) ⭐ 3,064 | 🐛 705 | 🌐 Rust | 📅 2026-12-01.
   Proof of Transfer blockchain from Blockstack.
-* [NEAR](https://github.com/nearprotocol/nearcore) ⭐ 2,624 | 🐛 561 | 🌐 Rust | 📅 2026-11-30.
+* [NEAR](https://github.com/nearprotocol/nearcore) ⭐ 2,624 | 🐛 567 | 🌐 Rust | 📅 2026-12-02.
   NEAR Protocol - scalable and usable blockchain.
 * [Namada](https://github.com/anoma/namada) ⭐ 2,512 | 🐛 220 | 🌐 Rust | 📅 2026-11-24.
   Proof-of-Stake L1 for interchain asset-agnostic privacy.
-* [NYM](https://github.com/nymtech/nym) ⭐ 1,993 | 🐛 235 | 🌐 Rust | 📅 2026-11-30.
+* [NYM](https://github.com/nymtech/nym) ⭐ 1,994 | 🐛 234 | 🌐 Rust | 📅 2026-12-01.
   Selective privacy via a mixnet preventing metadata analysis.
-* [Internet Computer Protocol (ICP)](https://github.com/dfinity/ic) ⭐ 1,813 | 🐛 183 | 🌐 Rust | 📅 2026-11-30.
+* [Internet Computer Protocol (ICP)](https://github.com/dfinity/ic) ⭐ 1,813 | 🐛 185 | 🌐 Rust | 📅 2026-12-02.
   The world’s first blockchain that runs at web speed and can increase
   its capacity without bound.
 * [OpenEthereum](https://github.com/openethereum/openethereum) ⚠️ Archived.
   The Ethereum Rust client
-* [Holochain](https://github.com/holochain/holochain) ⭐ 1,401 | 🐛 266 | 🌐 Rust | 📅 2026-11-30.
+* [Holochain](https://github.com/holochain/holochain) ⭐ 1,401 | 🐛 267 | 🌐 Rust | 📅 2026-12-01.
   The core Holochain framework written in rust, a container, and
   hdk-rust library for writing Zomes.
 * [CITA](https://github.com/cryptape/cita) ⭐ 1,302 | 🐛 11 | 🌐 Rust | 📅 2022-12-10.
@@ -60,24 +60,24 @@
 * [Nervos CKB](https://github.com/nervosnetwork/ckb) ⭐ 1,213 | 🐛 99 | 🌐 Rust | 📅 2026-11-30.
   Nervos CKB is a public permissionless blockchain, the common
   knowledge layer of Nervos network.
-* [Ethrex](https://github.com/lambdaclass/ethrex) ⭐ 917 | 🐛 1,090 | 🌐 Rust | 📅 2026-11-30.
+* [Ethrex](https://github.com/lambdaclass/ethrex) ⭐ 917 | 🐛 1,101 | 🌐 Rust | 📅 2026-12-01.
   Minimalist, fast and modular implementation of the Ethereum protocol in Rust. L1 and L2 execution client.
 * [Parity Bitcoin](https://github.com/paritytech/parity-bitcoin) ⭐ 722 | 🐛 54 | 🌐 Rust | 📅 2023-06-14.
   The Parity Bitcoin client.
-* [Conflux](https://github.com/Conflux-Chain/conflux-rust) ⭐ 716 | 🐛 78 | 🌐 Rust | 📅 2026-11-30.
+* [Conflux](https://github.com/Conflux-Chain/conflux-rust) ⭐ 716 | 🐛 79 | 🌐 Rust | 📅 2026-12-01.
   The Rust implementation of Conflux protocol.
-* [Forest](https://github.com/ChainSafe/forest) ⭐ 699 | 🐛 117 | 🌐 Rust | 📅 2026-11-30.
+* [Forest](https://github.com/ChainSafe/forest) ⭐ 699 | 🐛 122 | 🌐 Rust | 📅 2026-12-01.
   An implementation of Filecoin written in Rust.
-* [Tendermint](https://github.com/informalsystems/tendermint-rs) ⭐ 670 | 🐛 182 | 🌐 Rust | 📅 2026-11-11.
+* [Tendermint](https://github.com/informalsystems/tendermint-rs) ⭐ 670 | 🐛 183 | 🌐 Rust | 📅 2026-12-01.
   Tendermint is a high-performance blockchain consensus engine for
   Byzantine fault tolerant applications.
-* [Zebra](https://github.com/ZcashFoundation/zebra) ⭐ 639 | 🐛 676 | 🌐 Rust | 📅 2026-11-30.
+* [Zebra](https://github.com/ZcashFoundation/zebra) ⭐ 639 | 🐛 682 | 🌐 Rust | 📅 2026-12-01.
   An ongoing Rust implementation of a Zcash node.
 * [Radix](https://github.com/radixdlt/radixdlt-scrypto) ⭐ 410 | 🐛 29 | 🌐 Rust | 📅 2026-09-07.
   Sharded smart contract DeFi platform.
 * [Casper](https://github.com/casper-network/casper-node) ⭐ 394 | 🐛 241 | 🌐 Rust | 📅 2026-11-27.
   A decentralized L1 PoS blockchain designed to accelerate enterprise and developer adoption.
-* [Gear](https://github.com/gear-tech/gear) ⭐ 263 | 🐛 125 | 🌐 Rust | 📅 2026-11-30.
+* [Gear](https://github.com/gear-tech/gear) ⭐ 263 | 🐛 125 | 🌐 Rust | 📅 2026-12-01.
   Computational component of Polkadot network.
 * [Zero-chain](https://github.com/LayerXcom/zero-chain) ⭐ 262 | 🐛 59 | 🌐 Rust | 📅 2025-02-03.
   A privacy-preserving blockchain on Substrate.
@@ -96,7 +96,7 @@
   Rust implementation of Zcash protocol.
 * [Mina Protocol](https://github.com/ChainSafe/mina-rs) ⚠️ Archived.
   A rust implementation of the mina succinct blockchain.
-* [Polymesh](https://github.com/PolymathNetwork/Polymesh) ⭐ 169 | 🐛 4 | 🌐 Rust | 📅 2026-11-30.
+* [Polymesh](https://github.com/PolymathNetwork/Polymesh) ⭐ 169 | 🐛 4 | 🌐 Rust | 📅 2026-12-01.
   The Polymesh blockchain (built on Substrate) is an identity orientated chain
   for the issuance, lifecycle management and settlement of regulated securities.
 * [Nomic](https://github.com/nomic-io/nomic) ⭐ 154 | 🐛 18 | 🌐 Rust | 📅 2026-05-12.
@@ -106,7 +106,7 @@
   A rust port of Nano: the eco-friendly & feeless digital currency
 * [Enigma](https://github.com/enigmampc/enigma-core) ⚠️ Archived secures the
   decentralized web.
-* [Chainflip](https://github.com/chainflip-io/chainflip-backend/) ⭐ 73 | 🐛 63 | 🌐 Rust | 📅 2026-11-30.
+* [Chainflip](https://github.com/chainflip-io/chainflip-backend/) ⭐ 73 | 🐛 63 | 🌐 Rust | 📅 2026-12-01.
   Native Cross-Chain Swaps.
 * [Secret Network](https://github.com/SecretFoundation/SecretNetwork) ⭐ 30 | 🐛 0 | 📅 2020-11-14.
   A privacy-first blockchain that uses Rust to enable "secret contracts", ensuring data is encrypted while being processed on-chain.
@@ -147,9 +147,9 @@
 
 * [Substrate](https://github.com/paritytech/substrate) ⚠️ Archived.
   The platform for blockchain innovators.
-* [Anchor](https://github.com/coral-xyz/anchor) ⭐ 5,176 | 🐛 101 | 🌐 Rust | 📅 2026-11-30
+* [Anchor](https://github.com/coral-xyz/anchor) ⭐ 5,177 | 🐛 105 | 🌐 Rust | 📅 2026-12-02
   is a framework for Solana's Sealevel runtime providing several convenient developer tools for writing smart contracts.
-* [Tendermint ABCI](https://github.com/informalsystems/tendermint-rs/tree/master/abci) ⭐ 670 | 🐛 182 | 🌐 Rust | 📅 2026-11-11.
+* [Tendermint ABCI](https://github.com/informalsystems/tendermint-rs/tree/master/abci) ⭐ 670 | 🐛 183 | 🌐 Rust | 📅 2026-12-01.
   Tendermint ABCI server, written in the Rust programming language.
 * [slingshot](https://github.com/stellar/slingshot) ⚠️ Archived.
   A new blockchain architecture under active development, with a
@@ -168,32 +168,32 @@
   Rust implementation of the Inter-Blockchain Communication (IBC) protocol.
 * [AtomicDEX](https://github.com/KomodoPlatform/atomicDEX-API) ⚠️ Archived.
   Cross-chain and cross-protocol p2p orderbook based decentralized exchange and interoperability bridge (self-custodial).
-* [Hyperlane](https://github.com/hyperlane-xyz/hyperlane-monorepo) ⭐ 76 | 🐛 949 | 🌐 TypeScript | 📅 2026-11-30.
+* [Hyperlane](https://github.com/hyperlane-xyz/hyperlane-monorepo) ⭐ 76 | 🐛 945 | 🌐 TypeScript | 📅 2026-12-01.
   Framework for permissionless, modular interoperability. The offchain clients are written in Rust, as well as the smart contracts for Solana VM and CosmWasm.
 * [Comit](https://github.com/comit-network/).
   An open protocol facilitating trustless cross-blockchain applications.
 
 ## Virtual Machines
 
-* [Wasmer](https://github.com/wasmerio/wasmer) ⭐ 21,265 | 🐛 192 | 🌐 Rust | 📅 2026-11-30.
+* [Wasmer](https://github.com/wasmerio/wasmer) ⭐ 21,271 | 🐛 192 | 🌐 Rust | 📅 2026-11-30.
   A convenient Rust wrapper over WebAssembly backends.
-* [Wasmtime](https://github.com/CraneStation/wasmtime) ⭐ 18,920 | 🐛 869 | 🌐 Rust | 📅 2026-11-30.
+* [Wasmtime](https://github.com/CraneStation/wasmtime) ⭐ 18,925 | 🐛 864 | 🌐 Rust | 📅 2026-12-02.
   Standalone JIT-style runtime for WebAssembly, using Cranelift.
 * [EVM Parity](https://github.com/paritytech/parity-ethereum/tree/master/evmbin) ⚠️ Archived.
   Parity implementation of EVM.
-* [Lunatic](https://github.com/lunatic-solutions/lunatic) ⭐ 4,891 | 🐛 50 | 🌐 Rust | 📅 2025-03-29.
+* [Lunatic](https://github.com/lunatic-solutions/lunatic) ⭐ 4,892 | 🐛 50 | 🌐 Rust | 📅 2025-03-29.
   Erlang-inspired runtime for WebAssembly.
-* [Wasmi](https://github.com/paritytech/wasmi) ⭐ 2,356 | 🐛 42 | 🌐 Rust | 📅 2026-11-28.
+* [Wasmi](https://github.com/paritytech/wasmi) ⭐ 2,357 | 🐛 41 | 🌐 Rust | 📅 2026-12-02.
   WebAssembly interpreter.
-* [CosmWasm](https://github.com/CosmWasm/cosmwasm) ⭐ 1,146 | 🐛 49 | 🌐 Rust | 📅 2026-11-13.
+* [CosmWasm](https://github.com/CosmWasm/cosmwasm) ⭐ 1,145 | 🐛 49 | 🌐 Rust | 📅 2026-11-13.
   Multi-chain smart contract platform built for the Cosmos ecosystem.
-* [Polygon Miden](https://github.com/maticnetwork/miden) ⭐ 781 | 🐛 184 | 🌐 Rust | 📅 2026-11-30.
+* [Polygon Miden](https://github.com/maticnetwork/miden) ⭐ 781 | 🐛 183 | 🌐 Rust | 📅 2026-12-01.
   SNARK based VM.
-* [CKB-VM](https://github.com/nervosnetwork/ckb-vm) ⭐ 423 | 🐛 19 | 🌐 Rust | 📅 2026-11-02.
+* [CKB-VM](https://github.com/nervosnetwork/ckb-vm) ⭐ 423 | 🐛 21 | 🌐 Rust | 📅 2026-12-01.
   RISC-V virtual machine.
-* [FVM](https://github.com/filecoin-project/ref-fvm) ⭐ 421 | 🐛 187 | 🌐 Rust | 📅 2026-11-27.
+* [FVM](https://github.com/filecoin-project/ref-fvm) ⭐ 421 | 🐛 192 | 🌐 Rust | 📅 2026-12-01.
   The Filecoin Virtual Machine is a hypervisor-inspired Wasm execution environment that supports multiple runtimes, including the EVM.
-* [FuelVM](https://github.com/FuelLabs/fuel-vm) ⭐ 370 | 🐛 60 | 🌐 Rust | 📅 2026-11-26.
+* [FuelVM](https://github.com/FuelLabs/fuel-vm) ⭐ 370 | 🐛 60 | 🌐 Rust | 📅 2026-12-02.
   Interpreter for the FuelVM, a blazingly fast blockchain virtual machine.
 * [Zinc](https://github.com/matter-labs/zinc) ⚠️ Archived.
   Zinc zk smart contract language.
@@ -204,7 +204,7 @@
 
 ## General-Purpose Consensus
 
-* [Raft](https://github.com/pingcap/raft-rs) ⭐ 3,426 | 🐛 90 | 🌐 Rust | 📅 2026-11-26.
+* [Raft](https://github.com/pingcap/raft-rs) ⭐ 3,426 | 🐛 89 | 🌐 Rust | 📅 2026-12-01.
   Raft distributed consensus algorithm implemented in Rust.
 * [Honey Badger](https://github.com/poanetwork/hbbft) ⭐ 369 | 🐛 44 | 🌐 Rust | 📅 2024-01-06.
   An implementation of the paper "Honey Badger of BFT Protocols" in
@@ -214,13 +214,13 @@
 
 ## P2P Network Libraries
 
-* [rust-libp2p](https://github.com/libp2p/rust-libp2p) ⭐ 5,658 | 🐛 313 | 🌐 Rust | 📅 2026-11-28.
+* [rust-libp2p](https://github.com/libp2p/rust-libp2p) ⭐ 5,659 | 🐛 314 | 🌐 Rust | 📅 2026-11-28.
   The Rust Implementation of the libp2p networking stack.
 * [crust](https://github.com/maidsafe/crust) ⚠️ Archived.
   Reliable P2P network connections in Rust with NAT traversal. One of
   the most needed libraries for any server-less / decentralised
   projects.
-* [Tentacle](https://github.com/driftluo/tentacle) ⭐ 225 | 🐛 1 | 🌐 Rust | 📅 2026-11-30.
+* [Tentacle](https://github.com/driftluo/tentacle) ⭐ 225 | 🐛 1 | 🌐 Rust | 📅 2026-12-01.
   A multiplexed p2p network framework that supports custom protocols
 * [P2P NAT-Traversal](https://github.com/ustulation/p2p) ⭐ 152 | 🐛 5 | 🌐 Rust | 📅 2018-11-27.
   NAT Traversal techniques for p2p communication.
@@ -250,9 +250,9 @@
 
 * [zkSync](https://github.com/matter-labs/zksync) ⭐ 4,907 | 🐛 106 | 🌐 Rust | 📅 2026-11-19.
   Matter Labs' scaling eth L2 engine secured by zero-knowledge proofs.
-* [Noir language](https://github.com/noir-lang/noir) ⭐ 1,452 | 🐛 850 | 🌐 Rust | 📅 2026-11-30.
+* [Noir language](https://github.com/noir-lang/noir) ⭐ 1,454 | 🐛 854 | 🌐 Rust | 📅 2026-12-02.
   Noir is a Domain Specific Language for SNARK proving systems. (Aztec eth L2)
-* [Rust-Lightning](https://github.com/rust-bitcoin/rust-lightning) ⭐ 1,374 | 🐛 271 | 🌐 Rust | 📅 2026-11-30
+* [Rust-Lightning](https://github.com/rust-bitcoin/rust-lightning) ⭐ 1,374 | 🐛 269 | 🌐 Rust | 📅 2026-12-02
   is a Bitcoin Lightning library written in Rust.
   The main crate, lightning, does not handle networking,
   persistence, or any other I/O. Thus, it is runtime-agnostic,
@@ -308,4 +308,4 @@ International License](http://creativecommons.org/licenses/by/4.0/).
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
